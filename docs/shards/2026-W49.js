@@ -1,1 +1,1 @@
-window.TG_SHARD("2026-W49",[{"id":89977,"local_date":"2026-11-30","local_time":"09:51","hashtags":["#盤勢"],"text":"#盤勢 😗😗😗","preview":null}]);
+window.TG_SHARD("2026-W49",[{"id":89977,"local_date":"2026-11-30","local_time":"09:51","hashtags":["#盤勢"],"text":"#盤勢 😗😗😗","preview":null},{"id":89978,"local_date":"2026-11-30","local_time":"13:17","hashtags":[],"text":"如果還是有人說來不及….\n那就說不過去了喔😗","preview":null},{"id":89980,"local_date":"2026-11-30","local_time":"13:19","hashtags":["#盤勢"],"text":"#盤勢\n\n🫢","preview":null}]);
